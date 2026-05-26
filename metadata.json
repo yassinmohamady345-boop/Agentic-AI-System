@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Build Your First AI Agent eBook",
+  "description": "An interactive, visually rich, and professional eBook on learning to build AI agents from beginner to advanced.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
